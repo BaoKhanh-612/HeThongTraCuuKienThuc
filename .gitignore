@@ -1,0 +1,5 @@
+# Bỏ qua thư mục chứa ảnh
+uploads/
+
+# Bỏ qua file chứa mật khẩu (Tùy chọn: Nếu bạn không muốn đưa db_connect lên)
+# db_connect.php
